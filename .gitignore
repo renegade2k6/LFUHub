@@ -47,6 +47,6 @@
 !branding/hub-emblem-192.png
 !branding/hub-emblem-512.png
 
-# Wiki mini site (all subfolders)
-!WebWiki/
-!WebWiki/**
+# Codex mini site (all subfolders)
+!codex/
+!codex/**
